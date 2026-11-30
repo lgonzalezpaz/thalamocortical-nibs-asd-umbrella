@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this software or curated dataset, please cite it using the metadata below."
+title: "Thalamocortical vulnerability predicts the efficacy of non-invasive brain stimulation across autism spectrum disorder severity (TCM-NIBS)"
+version: "1.0.0"
+date-released: "2026-11-28"
+license: "MIT"
+type: software
+authors:
+  - family-names: "González-Paz"
+    given-names: "Lenin"
+    orcid: "https://orcid.org/0000-0003-0023-7342"
+    email: "lgonzalezpaz@gmail.com"
+    affiliation: "Centro de Biomedicina Molecular 'Dr. Humberto Fernández Morán', Instituto Venezolano de Investigaciones Científicas (IVIC), Maracaibo, Venezuela"
+  - family-names: "Alvarado"
+    given-names: "Ysaías J."
+    orcid: "https://orcid.org/0000-0002-2709-409X"
+    affiliation: "Centro de Biomedicina Molecular 'Dr. Humberto Fernández Morán', Instituto Venezolano de Investigaciones Científicas (IVIC), Maracaibo, Venezuela"
+  - family-names: "Cardozo-Urdaneta"
+    given-names: "Arlene"
+    orcid: "https://orcid.org/0009-0009-7400-2950"
+    affiliation: "Centro de Biomedicina Molecular 'Dr. Humberto Fernández Morán', Instituto Venezolano de Investigaciones Científicas (IVIC), Maracaibo, Venezuela"
+  - family-names: "Lossada"
+    given-names: "Carla"
+    orcid: "https://orcid.org/0000-0003-3346-7101"
+    affiliation: "Centro de Biomedicina Molecular 'Dr. Humberto Fernández Morán', Instituto Venezolano de Investigaciones Científicas (IVIC), Maracaibo, Venezuela"
+  - family-names: "Delgado"
+    given-names: "Ariana"
+    orcid: "https://orcid.org/0000-0003-2426-779X"
+    affiliation: "Centro de Biomedicina Molecular 'Dr. Humberto Fernández Morán', Instituto Venezolano de Investigaciones Científicas (IVIC), Maracaibo, Venezuela"
+  - family-names: "Quintero"
+    given-names: "Máximo"
+    affiliation: "Servicio de Neurología, SAHUM; Facultad de Medicina, Universidad del Zulia, Maracaibo, Venezuela"
+keywords:
+  - autism spectrum disorder
+  - non-invasive brain stimulation
+  - network meta-analysis
+  - umbrella review
+  - thalamocortical circuitry
+  - CPEB4
+  - SRRM4
+  - rTMS
+  - TBS
+  - tDCS
+  - tACS
+  - tPCS
+  - TPS

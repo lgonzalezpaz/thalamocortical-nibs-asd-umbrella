@@ -1,0 +1,55 @@
+{
+  "title": "Code and Curated Data for: Thalamocortical vulnerability predicts the efficacy of non-invasive brain stimulation across autism spectrum disorder severity (TCM-NIBS)",
+  "upload_type": "software",
+  "description": "Reproducible computational repository implementing the PRISMA-2020 umbrella synthesis, graph-theoretical random-effects network meta-analysis (NMA), confounder-adjusted meta-regression, multiscale thalamocortical vulnerability engagement (TVEI) biophysical model, Saltelli-Sobol / Dirichlet sensitivity suite, and independent first-principles mathematical audit linking clinical NIBS efficacy across mild, moderate, and severe-profound ASD to thalamic CPEB4 microexon 4 splicing vulnerability and DK68 structural connectomics.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "González-Paz, Lenin",
+      "affiliation": "Centro de Biomedicina Molecular 'Dr. Humberto Fernández Morán', IVIC, Maracaibo, Venezuela",
+      "orcid": "0000-0003-0023-7342"
+    },
+    {
+      "name": "Alvarado, Ysaías J.",
+      "affiliation": "Centro de Biomedicina Molecular 'Dr. Humberto Fernández Morán', IVIC, Maracaibo, Venezuela",
+      "orcid": "0000-0002-2709-409X"
+    },
+    {
+      "name": "Cardozo-Urdaneta, Arlene",
+      "affiliation": "Centro de Biomedicina Molecular 'Dr. Humberto Fernández Morán', IVIC, Maracaibo, Venezuela",
+      "orcid": "0009-0009-7400-2950"
+    },
+    {
+      "name": "Lossada, Carla",
+      "affiliation": "Centro de Biomedicina Molecular 'Dr. Humberto Fernández Morán', IVIC, Maracaibo, Venezuela",
+      "orcid": "0000-0003-3346-7101"
+    },
+    {
+      "name": "Delgado, Ariana",
+      "affiliation": "Centro de Biomedicina Molecular 'Dr. Humberto Fernández Morán', IVIC, Maracaibo, Venezuela",
+      "orcid": "0000-0003-2426-779X"
+    },
+    {
+      "name": "Quintero, Máximo",
+      "affiliation": "Servicio de Neurología, SAHUM; Universidad del Zulia, Maracaibo, Venezuela"
+    }
+  ],
+  "keywords": [
+    "autism spectrum disorder",
+    "non-invasive brain stimulation",
+    "network meta-analysis",
+    "umbrella review",
+    "thalamocortical circuitry",
+    "CPEB4 microexon 4",
+    "biophysical model"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23283585",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    }
+  ]
+}
